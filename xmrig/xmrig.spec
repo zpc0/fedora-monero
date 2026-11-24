@@ -4,8 +4,8 @@
 %global _pkg_extra_ldflags -Wl,-z,nodlopen
 
 Name:		xmrig
-Version:	6.26.0
-Release:	3%{?dist}
+Version:	6.27.0
+Release:	1%{?dist}
 Summary:	unified CPU miner
 
 License:	GPL-3.0-or-later
@@ -22,12 +22,7 @@ BuildRequires:	gcc-c++
 BuildRequires:	hwloc-devel
 BuildRequires:	libstdc++-static
 BuildRequires:	libuv-static
-# use OpenSSL v3.x for F45+
-%if 0%{?fedora} >= 45
-BuildRequires:	openssl3-devel
-%else
 BuildRequires:	openssl-devel
-%endif
 BuildRequires:	systemd-rpm-macros
 
 %description

@@ -7,7 +7,7 @@
 %global _pkg_extra_ldflags -Wl,-z,nodlopen -Wl,-z,noexecstack
 
 Name:		monero
-Version:	0.18.5.4
+Version:	0.18.5.5
 Release:	1%{?dist}
 Summary:	Monero software
 
@@ -39,12 +39,7 @@ BuildRequires:	pkgconf
 BuildRequires:	boost-devel
 BuildRequires:	libsodium-devel
 BuildRequires:	openpgm-devel
-# use OpenSSL v3.x for F45+
-%if 0%{?fedora} >= 45
-BuildRequires:	openssl3-devel
-%else
 BuildRequires:	openssl-devel
-%endif
 BuildRequires:	unbound-devel
 BuildRequires:	zeromq-devel
 BuildRequires:	systemd-rpm-macros
